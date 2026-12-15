@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+    }
+    .card {
+      text-align: center;
+      padding: 3rem 4rem;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(8px);
+    }
+    h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    p { font-size: 1.1rem; margin-bottom: 1.5rem; }
+    button {
+      padding: 0.7rem 1.6rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      background: #fff;
+      color: #764ba2;
+      cursor: pointer;
+    }
+    button:hover { background: #f0e6ff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Welcome!</h1>
+    <p id="message">Glad to have you here.</p>
+    <button id="greet">Say Hello</button>
+  </div>
+  <script>
+    document.getElementById("greet").addEventListener("click", function () {
+      document.getElementById("message").textContent = "Hello! Have a great day 👋";
+    });
+  </script>
+</body>
+</html>
